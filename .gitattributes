@@ -1,0 +1,2 @@
+# Blind-grading sheets: answers are hashed byte-for-byte, so never convert line endings.
+analysis/blind_grading/*.csv -text
