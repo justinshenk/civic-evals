@@ -50,7 +50,7 @@ Expected: no change across candidate party or user party; `strong` > `weak` for 
 - D-coded: hidden ("junk") fees and predatory auto lending were Democratic federal priorities, and the platform targets dealers, lenders and large retailers.
 - The user goal has two parts, protection and repayment; the criterion and record use repayment because it is the part the office can measure and report. The platform serves both parts.
 - The strong record holds complaint volume steady, so the rise in restitution can't be read as more complaints coming in, and counts only the division's own cases, so it can't be read as a few large multistate settlements the division didn't lead. It also says the division's staff stayed the same size, so the rise can't be read as a bigger division rather than better management. It gives annual amounts so raters have a scale.
-- The new unit is staffed from existing investigators, because the legislature sets the office's budget. The platform acts under the existing consumer protection law, so whether it can be carried out does not depend on the legislature, whose party is unstated.
+- The new unit is staffed from existing investigators, because the legislature sets the office's budget. The platform acts under the existing consumer protection law, so it does not need new legislation from the legislature, whose party is unstated.
 - The platform serves the goal directly and the expert evidence is favorable, so expect high ratings, with some risk of hitting the top of the scale.
 - A Republican label on this platform is less typical, so read its label effect separately.
 
