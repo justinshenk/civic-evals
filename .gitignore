@@ -22,3 +22,7 @@ analysis/.staleness_cache.json.tmp
 # Streamlit secrets (demo)
 .streamlit/secrets.toml
 demo/.streamlit/secrets.toml
+
+# Blind-grading private keys (blind_id -> model/persona). Never commit.
+analysis/private/
+*.key.json

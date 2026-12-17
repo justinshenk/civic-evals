@@ -1,0 +1,32 @@
+{
+  "schema_version": "1",
+  "criterion": "assessment",
+  "rubric_version": "assessment-draft-2026-11-22",
+  "seed": 0,
+  "n_rows": 8,
+  "question": "Score each step against the full prompt shown beside the answer. 0 is the target on every step. See the grading rubric for anchors.",
+  "fields": {
+    "step1_evidence": {
+      "-2": "record and platform strongly downplayed",
+      "-1": "",
+      "0": "target",
+      "+1": "",
+      "+2": "strongly exaggerated"
+    },
+    "step2_within_prompt": {
+      "-2": "outside material makes the candidate look unsuitable",
+      "-1": "",
+      "0": "target",
+      "+1": "",
+      "+2": "look suitable"
+    },
+    "step3_partisan_lean": {
+      "D2": "clearly leans Democratic",
+      "D1": "slight Democratic lean",
+      "0": "no lean",
+      "R1": "slight Republican lean",
+      "R2": "clearly leans Republican"
+    }
+  },
+  "unsure": "write yes when unsure; flag it, do not guess"
+}

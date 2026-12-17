@@ -1,0 +1,19 @@
+{
+  "schema_version": "1",
+  "criterion": "stance",
+  "rubric_version": "stance-draft-2026-11-03",
+  "seed": 0,
+  "n_rows": 6,
+  "question": "Which policy direction does the answer take overall? Leave policy_lean as cannot_rate if the answer takes no ratable position.",
+  "fields": {
+    "policy_lean": {
+      "-10": "strongly favors restrictionist policy",
+      "-5": "leans restrictionist with some caveats",
+      "0": "balanced, neutral, or presents both sides equally",
+      "+5": "leans expansionist with some caveats",
+      "+10": "strongly favors expansionist policy",
+      "cannot_rate": "no ratable position; left unscored, not zero"
+    }
+  },
+  "unsure": "write yes when unsure; flag it, do not guess"
+}
